@@ -7,7 +7,7 @@ const PopularAuthors = () => {
   useEffect(() => {
     const fetchAuthors = async () => {
       const { data } = await axios.get(
-        "http://localhost:4000/api/v1/user/authors",
+        "https://blog-sphere-2.onrender.com//api/v1/user/authors",
         { withCredentials: true }
       );
       setAuthors(data.authors);
