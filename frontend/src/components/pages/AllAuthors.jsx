@@ -9,7 +9,7 @@ const AllAuthors = () => {
   useEffect(() => {
     const fetchAuthors = async () => {
       const { data } = await axios.get(
-        "https://blog-sphere-2.onrender.com//api/v1/user/authors",
+        "http://localhost:4000/api/v1/user/authors",
         { withCredentials: true }
       );
       setAuthors(data.authors);
